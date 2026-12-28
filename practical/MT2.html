@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+
+<style>
+body {
+    background: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 350px;
+    padding: 25px;
+    background: white;
+    border: 2px solid #8de3d1;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px gray;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-bottom: 1px solid gray;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background: #77718c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.terms {
+    margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Registration Form</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Password</label>
+<input type="password" placeholder="Enter your password" required>
+
+<label>Gender</label>
+<input type="radio" name="gender" required> Male
+<input type="radio" name="gender"> Female
+
+<label>Course</label>
+<select required>
+<option value="">Select your course</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Tech</option>
+<option>MCA</option>
+</select>
+
+<div class="terms">
+<input type="checkbox" required>
+I agree to the terms and conditions
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+</div>
+
+</body>
+</html>
